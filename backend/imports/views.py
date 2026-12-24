@@ -1,6 +1,8 @@
 import json
+from django.utils import timezone
+import csv
 
-from django.http import JsonResponse
+from django.http import JsonResponse, HttpResponse
 from django.views.decorators.csrf import csrf_exempt
 from django.views.decorators.http import require_http_methods
 
@@ -80,3 +82,119 @@ def review_queue(request):
         })
 
     return JsonResponse({"count": len(results), "results": results})
+
+@csrf_exempt
+@require_http_methods(["POST"])
+def resolve_review_item(request, item_id):
+    try:
+        item = ReviewItem.objects.select_related(
+            "source_record"
+        ).get(pk=item_id)
+    except ReviewItem.DoesNotExist:
+        return JsonResponse({"error": "Review item not found."}, status=404)
+
+    try:
+        data = json.loads(request.body or "{}")
+    except json.JSONDecodeError:
+        return JsonResponse({"error": "Invalid JSON body."}, status=400)
+
+    action = data.get("action")
+    if action not in ("approve", "reject", "edit"):
+        return JsonResponse(
+            {"error": "Action must be approve, reject, or edit."},
+            status=400,
+        )
+
+    if item.status != ReviewItem.Status.PENDING:
+        return JsonResponse(
+            {"error": "This review item has already been resolved."},
+            status=409,
+        )
+
+    record = item.source_record
+
+    if action == "edit":
+        field_name = data.get("field")
+        value = data.get("value")
+
+        if not field_name or field_name not in record.normalized_data:
+            return JsonResponse(
+                {"error": "Provide a valid field and value."},
+                status=400,
+            )
+
+        record.normalized_data[field_name] = value
+        record.save(update_fields=["normalized_data"])
+
+        item.field_name = field_name
+        item.resolution = {"action": "edit", "field": field_name, "value": value}
+        item.status = ReviewItem.Status.EDITED
+
+    elif action == "approve":
+        item.resolution = {"action": "approve"}
+        item.status = ReviewItem.Status.APPROVED
+
+    else:
+        item.resolution = {"action": "reject"}
+        item.status = ReviewItem.Status.REJECTED
+
+    item.resolved_at = timezone.now()
+    item.save()
+
+    return JsonResponse({
+        "message": "Review decision saved.",
+        "review_item_id": item.id,
+        "status": item.status,
+        "resolution": item.resolution,
+    })
+
+@require_http_methods(["GET"])
+def export_batch(request, batch_id):
+    try:
+        batch = ImportBatch.objects.get(pk=batch_id)
+    except ImportBatch.DoesNotExist:
+        return JsonResponse({"error": "Import batch not found."}, status=404)
+
+    records = SourceRecord.objects.filter(batch=batch).order_by("id")
+
+    response = HttpResponse(content_type="text/csv")
+    response["Content-Disposition"] = (
+        f'attachment; filename="propertytrust-batch-{batch_id}.csv"'
+    )
+
+    writer = csv.writer(response)
+
+    standard_fields = [
+        "record_id",
+        "incoming_id",
+        "source_name",
+        "review_status",
+        "issue_flags",
+    ]
+
+    data_fields = []
+    for record in records:
+        for field in record.normalized_data:
+            if field not in data_fields:
+                data_fields.append(field)
+
+    headers = standard_fields + data_fields
+    writer.writerow(headers)
+
+    for record in records:
+        row = [
+            record.record_id,
+            record.incoming_id,
+            record.source_name,
+            record.status,
+            json.dumps(record.issue_flags),
+        ]
+
+        row.extend(
+            record.normalized_data.get(field, "")
+            for field in data_fields
+        )
+
+        writer.writerow(row)
+
+    return response

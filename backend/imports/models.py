@@ -82,6 +82,8 @@ class ReviewItem(models.Model):
     proposed_value = models.JSONField(null=True, blank=True)
     resolution = models.JSONField(null=True, blank=True)
 
+    field_name = models.CharField(max_length=100, blank=True)
+
     status = models.CharField(
         max_length=20,
         choices=Status.choices,
