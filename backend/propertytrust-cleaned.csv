@@ -1,0 +1,188 @@
+record_id,incoming_id,source_name,review_status,issue_flags,record_id,id,address,city,state,zip,property_type,beds,baths,sqft,year_built,lot_sqft,list_price,arv_estimate,repair_estimate,rent_estimate_monthly,days_listed,status,source,listed_date
+R0001,P004,Partner Feed,needs_review,"[""possible_duplicate""]",R0001,P004,2765 Walnut Dr,Dallas,TX,75236,Single Family,4,1.5,2035,1965,5169,147000,259000,21000,2630,78,Active,Partner Feed,2026-11-17
+R0002,P018,county_records,needs_review,"[""missing_sqft"", ""possible_duplicate""]",R0002,P018,2685 Juniper Ct,Fort Worth,TX,76148,Townhouse,2,2.5,,1988,12666,159000,207000,29000,1620,2,New,county_records,2026-05-25
+R0003,P118,manual entry,needs_review,"[""missing_baths""]",R0003,P118,5085 Poplar Blvd,Atlanta,GA,30361,Single Family,4,,2470,2013,7593,144000,213000,27000,1850,18,New,manual entry,2026-03-09
+R0004,P041,county_records,needs_review,"[""missing_beds"", ""suspicious_sqft""]",R0004,P041,7470 Poplar Dr,Dallas,TX,75236,Single Family,,2,120,1973,5684,189000,360000,27000,3840,46,New,county_records,2026-11-24
+R0005,P006,agent spreadsheet,needs_review,"[""missing_zip"", ""possible_duplicate""]",R0005,P006,9678 Magnolia Ct,Atlanta,GA,,Single Family,4,2,2470,2013,7593,144000,213000,27000,1850,18,New,agent spreadsheet,2026-02-04
+R0006,P081,county_records,new,[],R0006,P081,1327 Hickory Ct,Dallas,TX,75236,Single Family,5,2,3113,1973,5684,189000,360000,27000,3840,46,New,county_records,2026-11-08
+R0007,P088,Partner Feed,needs_review,"[""invalid_zip""]",R0007,P088,9209 Willow Ct,Kansas City,MO,6416,Single Family,3,2,1071,1967,10912,135000,171000,23000,1120,24,Active,Partner Feed,2026-11-22
+R0008,P001,agent spreadsheet,needs_review,"[""possible_duplicate""]",R0008,P001,1525 Hickory Ln,Fort Worth,TX,76114,Single Family,2,3,1976,1986,5535,156000,254000,25000,2660,28,Active,agent spreadsheet,2026-08-13
+R0009,P011,LEGACY,needs_review,"[""possible_duplicate""]",R0009,P011,1264 Willow Blvd,Indianapolis,IN,46217,Single Family,2,1.5,1770,1963,5104,187000,313000,21000,2220,5,Active,LEGACY,2026-10-11
+R0010,P010,LEGACY,needs_review,"[""possible_duplicate""]",R0010,P010,8936 Ash Blvd,Houston,TX,77098,Single Family,3,3,2796,1976,9107,256000,275000,41000,1940,52,Active,LEGACY,2026-07-08
+R0011,P068,Partner Feed,new,[],R0011,P068,6122 Hickory Ave,Dallas,TX,75236,Single Family,5,2,3113,1973,5684,189000,360000,27000,3840,46,New,Partner Feed,2026-11-26
+R0012,P113,manual entry,new,[],R0012,P113,1481 Elm Ct,Houston,TX,77040,Townhouse,3,1.5,3059,1955,5290,321000,446000,31000,3490,11,Pending,manual entry,2026-04-17
+R0013,P012,county_records,needs_review,"[""missing_baths"", ""possible_duplicate""]",R0013,P012,4082 Ash Ln,Atlanta,GA,30362,Single Family,3,,2838,1982,5545,255000,416000,46000,3690,13,Pending,county_records,2026-01-01
+R0014,P008,agent spreadsheet,needs_review,"[""possible_duplicate""]",R0014,P008,8302 ASH AVE,Memphis,TN,38174,Single Family,2,2,2630,1975,8889,240000,372000,41000,2720,82,New,agent spreadsheet,2026-02-27
+R0015,P057,Partner Feed,needs_review,"[""missing_beds""]",R0015,P057,5556 Pine St,Memphis,TN,38182,Single Family,,1,2802,1975,13485,137000,169000,21000,1520,77,Active,Partner Feed,2026-08-09
+R0016,P101,manual entry,new,[],R0016,P101,4683 Poplar Ct,Kansas City,MO,64148,Townhouse,2,2.5,3055,1980,9067,218000,326000,39000,2490,86,Pending,manual entry,2026-07-17
+R0017,P034,manual entry,needs_review,"[""suspicious_price""]",R0017,P034,1431 Oak Blvd,Atlanta,GA,30346,Townhouse,3,2.5,2169,2014,9491,9999999,366000,39000,3650,12,Active,manual entry,2026-11-08
+R0018,P018,agent spreadsheet,needs_review,"[""possible_duplicate""]",R0018,P018,2685 Juniper Ct,Fort Worth,TX,76148,Townhouse,2,2.5,1723,1988,12666,159000,207000,29000,1620,2,New,agent spreadsheet,2026-12-27
+R0019,P035,LEGACY,needs_review,"[""invalid_zip""]",R0019,P035,2346 Willow Dr,Atlanta,GA,3035,Single Family,4,3,3082,2008,6547,184000,252000,33000,1520,28,Active,LEGACY,2026-05-27
+R0020,P089,Partner Feed,new,[],R0020,P089,1296 Willow St,Houston,TX,77098,Single Family,3,3,2796,1976,9107,256000,275000,41000,1940,52,Active,Partner Feed,2026-03-13
+R0021,P008,Partner Feed,needs_review,"[""missing_sqft"", ""possible_duplicate""]",R0021,P008,8302 Ash Ave,Memphis,TN,38174,Single Family,2,2,,1975,8889,240000,372000,41000,2720,82,New,Partner Feed,2026-08-10
+R0022,P011,county_records,needs_review,"[""possible_duplicate""]",R0022,P011,1264 Willow Blvd,Indianapolis,IN,46217,Single Family,2,1.5,1770,1963,5104,187000,313000,21000,2220,5,Active,county_records,2026-09-28
+R0023,P053,LEGACY,needs_review,"[""suspicious_price""]",R0023,P053,696 Poplar Lane,Atlanta,GA,30372,Duplex,5,1,2665,1967,7502,1200,165000,36000,1750,52,Active,LEGACY,2026-08-10
+R0024,P027,agent spreadsheet,needs_review,"[""possible_duplicate""]",R0024,P027,2881 Sycamore St,Atlanta,GA,30346,Townhouse,3,2.5,2169,2014,9491,271000,366000,39000,3650,12,Active,agent spreadsheet,2026-03-06
+R0025,P067,agent spreadsheet,new,[],R0025,P067,6337 Juniper Ct,Kansas Cty,MO,64148,Townhouse,2,2.5,3055,1980,9067,218000,326000,39000,2490,86,Pending,agent spreadsheet,2026-07-06
+R0026,P029,county_records,needs_review,"[""possible_duplicate""]",R0026,P029,923 Birch Ave,Houston,TX,77025,Duplex,4,3,872,1968,6184,194000,357000,42000,3070,60,New,county_records,2026-02-28
+R0027,P023,manual entry,needs_review,"[""suspicious_price"", ""possible_duplicate""]",R0027,P023,1238 ASH DR,Atlanta,GA,30354,Townhouse,5,2,2282,1994,10548,9999999,256000,16000,1960,87,New,manual entry,2026-07-22
+R0028,P113,LEGACY,needs_review,"[""missing_baths"", ""suspicious_sqft""]",R0028,P113,995 Ash Ave,Houston,TX,77098,Single Family,3,,45000,1976,9107,256000,275000,41000,1940,52,Active,LEGACY,2026-10-28
+R0029,P023,Partner Feed,needs_review,"[""missing_sqft"", ""possible_duplicate""]",R0029,P023,1238 Ash Dr,Atlanta,GA,30354,Townhouse,5,2,,1994,10548,134000,256000,16000,1960,87,New,Partner Feed,2026-11-10
+R0030,P029,manual entry,needs_review,"[""missing_sqft"", ""possible_duplicate""]",R0030,P029,923 Birch Ave,Houston,TX,77025,Duplex,4,3,,1968,6184,194000,357000,42000,3070,60,New,manual entry,2026-09-13
+R0031,P020,LEGACY,needs_review,"[""possible_duplicate""]",R0031,P020,7340 Birch Blvd,Fort Worth,TX,76164,Townhouse,4,2,1983,1960,4158,106000,141000,17000,1030,15,Active,LEGACY,2026-09-13
+R0032,P028,Partner Feed,needs_review,"[""possible_duplicate""]",R0032,P028,7562 Magnolia Blvd,Atlanta,GA,30383,Single Family,5,1.5,1453,1958,10291,106000,163000,15000,1600,64,Pending,Partner Feed,2026-03-27
+R0033,P008,LEGACY,needs_review,"[""missing_beds"", ""possible_duplicate""]",R0033,P008,8302 Ash Ave,Memphis,TN,38174,Single Family,,2,2630,1975,8889,240000,372000,41000,2720,82,New,LEGACY,2026-09-25
+R0034,P002,LEGACY,needs_review,"[""possible_duplicate""]",R0034,P002,2716 Willow Ln,Atlanta,GA,30353,Single Family,4,3,3082,2008,6547,184000,252000,33000,1520,28,Active,LEGACY,2026-10-13
+R0035,P094,agent spreadsheet,needs_review,"[""invalid_zip""]",R0035,P094,5781 Birch Ct,Atlanta,GA,3036,Single Family,4,2,2470,2013,7593,144000,213000,27000,1850,18,New,agent spreadsheet,2026-09-09
+R0036,P058,county_records,new,[],R0036,P058,9387 JUNIPER DR,Memphis,TN,38174,Single Family,2,2,2630,1975,8889,240000,372000,41000,2720,82,New,county_records,2026-10-07
+R0037,P027,county_records,needs_review,"[""missing_beds"", ""possible_duplicate""]",R0037,P027,2881 Sycamore St,Atlanta,GA,30346,Townhouse,,2.5,2169,2014,9491,271000,366000,39000,3650,12,Active,county_records,2026-09-13
+R0038,P016,LEGACY,needs_review,"[""missing_beds"", ""possible_duplicate""]",R0038,P016,3954 Magnolia St,Memphis,TN,38182,Single Family,,1,2802,1975,13485,137000,169000,21000,1520,77,Active,LEGACY,2026-03-02
+R0039,P017,county_records,needs_review,"[""possible_duplicate""]",R0039,P017,2245 Sycamore Blvd,Kansas City,MO,64148,Duplex,4,2.5,3165,1995,9180,166000,273000,20000,2000,10,Active,county_records,2026-07-15
+R0040,P017,Partner Feed,needs_review,"[""possible_duplicate""]",R0040,P017,2245 Sycamore Blvd,Kansas City,MO,64148,Duplex,4,2.5,3165,1995,9180,166000,273000,20000,2000,10,Active,Partner Feed,2026-12-26
+R0041,P005,Partner Feed,needs_review,"[""possible_duplicate""]",R0041,P005,626 Ash Dr,Houston,TX,77061,Single Family,3,2,1955,1983,5084,373000,490000,64000,3500,28,New,Partner Feed,2026-09-05
+R0042,P022,county_records,needs_review,"[""possible_duplicate""]",R0042,P022,4166 Pine Ave,Houston,TX,77099,Single Family,3,1.5,1575,2007,10267,94000,152000,11000,1620,5,Pending,county_records,2026-09-16
+R0043,P053,LEGACY,new,[],R0043,P053,6625 Walnut Dr,Indianapolis,IN,46217,Single Family,2,1.5,1770,1963,5104,187000,313000,21000,2220,5,Active,LEGACY,2026-03-18
+R0044,P107,manual entry,new,[],R0044,P107,7952 Hickory Ln,Kansas City,MO,64147,Single Family,2,2,1936,2013,4958,213000,286000,36000,2840,75,New,manual entry,2026-02-21
+R0045,P080,LEGACY,new,[],R0045,P080,303 Pine Ln,Atlanta,GA,30383,Single Family,5,1.5,1453,1958,10291,106000,163000,15000,1600,64,Pending,LEGACY,2026-09-05
+R0046,P016,Partner Feed,needs_review,"[""possible_duplicate""]",R0046,P016,3954 Magnolia St,Memphis,TN,38182,Single Family,2,1,2802,1975,13485,137000,169000,21000,1520,77,Active,Partner Feed,2026-05-09
+R0047,P112,manual entry,needs_review,"[""missing_beds""]",R0047,P112,6744 Poplar Lane,Fort Worth,TX,76164,Townhouse,,2,1983,1960,4158,106000,141000,17000,1030,15,Active,manual entry,2026-05-15
+R0048,P079,LEGACY,needs_review,"[""missing_sqft""]",R0048,P079,7449 Poplar Ln,Atlanta,GA,30362,Single Family,3,3,,1982,5545,255000,416000,46000,3690,13,Pending,LEGACY,2026-12-05
+R0049,P002,county_records,needs_review,"[""missing_zip"", ""missing_beds"", ""possible_duplicate""]",R0049,P002,2716 Willow Ln,Atlanta,GA,,Single Family,,3,3082,2008,6547,184000,252000,33000,1520,28,Active,county_records,2026-01-21
+R0050,P058,manual entry,needs_review,"[""missing_beds""]",R0050,P058,7913 Maple Ave,Fort Worth,TX,76114,Single Family,,3,1976,1986,5535,156000,254000,25000,2660,28,Active,manual entry,2026-04-03
+R0051,P004,agent spreadsheet,needs_review,"[""possible_duplicate""]",R0051,P004,2765 Walnut Dr,Dallas,TX,75236,Single Family,4,1.5,2035,1965,5169,147000,259000,21000,2630,78,Active,agent spreadsheet,2026-05-03
+R0052,P027,Partner Feed,needs_review,"[""suspicious_sqft"", ""possible_duplicate""]",R0052,P027,2881 Sycamore St,Atlanta,GA,30346,Townhouse,3,2.5,120,2014,9491,271000,366000,39000,3650,12,Active,Partner Feed,2026-02-21
+R0053,P093,agent spreadsheet,new,[],R0053,P093,1082 CEDAR BLVD,Atlanta,GA,30372,Duplex,5,1,2665,1967,7502,153000,165000,36000,1750,52,Active,agent spreadsheet,2026-09-04
+R0054,P005,agent spreadsheet,needs_review,"[""possible_duplicate""]",R0054,P005,626 ASH DR,Houston,TX,77061,Single Family,3,2,1955,1983,5084,373000,490000,64000,3500,28,New,agent spreadsheet,2026-02-09
+R0055,P021,agent spreadsheet,needs_review,"[""invalid_zip"", ""possible_duplicate""]",R0055,P021,754 Mesquite Dr,Dallas,TX,752369363,Single Family,5,2,3113,1973,5684,189000,360000,27000,3840,46,New,agent spreadsheet,2026-03-21
+R0056,P030,LEGACY,needs_review,"[""possible_duplicate""]",R0056,P030,4347 Ash Ave,Indianapolis,IN,46291,Single Family,4,3,2917,2009,12540,322000,420000,53000,3520,63,Active,LEGACY,2026-12-06
+R0057,P007,LEGACY,needs_review,"[""possible_duplicate""]",R0057,P007,6353 Hickory Ln,Fort Worth,TX,76177,Single Family,5,1,1299,1974,13064,287000,461000,37000,2910,2,Active,LEGACY,2026-05-13
+R0058,P030,county_records,needs_review,"[""suspicious_sqft"", ""possible_duplicate""]",R0058,P030,4347 Ash Ave,Indianapolis,IN,46291,Single Family,4,3,45000,2009,12540,341000,420000,53000,3520,63,Active,county_records,2026-10-05
+R0059,P010,manual entry,needs_review,"[""possible_duplicate""]",R0059,P010,8936 Ash Blvd,Houston,TX,77098,Single Family,3,3,2796,1976,9107,256000,275000,41000,1940,52,Active,manual entry,2026-02-03
+R0060,P074,manual entry,new,[],R0060,P074,7561 Ash Ave,Houston,TX,77098,Single Family,3,3,2796,1976,9107,256000,275000,41000,1940,52,Active,manual entry,2026-06-28
+R0061,P088,LEGACY,new,[],R0061,P088,1338 Sycamore Street,Kansas City,MO,64167,Single Family,3,2,1071,1967,10912,128000,171000,23000,1120,24,Active,LEGACY,2026-02-24
+R0062,P093,agent spreadsheet,new,[],R0062,P093,8138 JUNIPER AVE,Houston,TX,77040,Townhouse,3,1.5,3059,1955,5290,321000,446000,31000,3490,11,Pending,agent spreadsheet,2026-02-28
+R0063,P020,county_records,needs_review,"[""missing_beds"", ""possible_duplicate""]",R0063,P020,7340 Birch Blvd,Fort Worth,TX,76164,Townhouse,,2,1983,1960,4158,106000,141000,17000,1030,15,Active,county_records,2026-01-13
+R0064,P024,agent spreadsheet,needs_review,"[""possible_duplicate""]",R0064,P024,7250 Hickory Ct,Dallas,TX,75224,Duplex,2,2,1581,1988,13446,95000,159000,12000,1580,25,Active,agent spreadsheet,2026-03-05
+R0065,P026,LEGACY,needs_review,"[""missing_baths"", ""possible_duplicate""]",R0065,P026,2952 Hickory Ct,Kansas City,MO,64148,Duplex,4,,3120,1971,12977,176000,238000,22000,2320,1,Active,LEGACY,2026-10-16
+R0066,P007,manual entry,needs_review,"[""missing_baths"", ""possible_duplicate""]",R0066,P007,6353 Hickory Ln,Fort Worth,TX,76177,Single Family,5,,1299,1974,13064,287000,461000,37000,2910,2,Active,manual entry,2026-10-06
+R0067,P104,manual entry,needs_review,"[""missing_sqft""]",R0067,P104,1363 Juniper Ln,Houston,TX,77040,Townhouse,3,1.5,,1955,5290,321000,446000,31000,3490,11,Pending,manual entry,2026-12-08
+R0068,P029,agent spreadsheet,needs_review,"[""suspicious_sqft"", ""possible_duplicate""]",R0068,P029,923 Birch Ave,Houston,TX,77025,Duplex,4,3,120,1968,6184,194000,357000,42000,3070,60,New,agent spreadsheet,2026-08-12
+R0069,P105,agent spreadsheet,needs_review,"[""missing_zip"", ""missing_beds""]",R0069,P105,9487 Oak Dr,Houston,TX,,Single Family,,3,2796,1976,9107,256000,275000,41000,1940,52,Active,agent spreadsheet,2026-12-10
+R0070,P023,LEGACY,needs_review,"[""missing_beds""]",R0070,P023,1238 Ash Drive,Atlanta,GA,30354,Townhouse,,2,2282,1994,10548,134000,256000,16000,1960,87,New,LEGACY,2026-11-24
+R0071,P044,county_records,needs_review,"[""missing_baths""]",R0071,P044,9715 Elm Avenue,Houston,TX,77061,Single Family,3,,1955,1983,5084,373000,490000,64000,3500,28,New,county_records,2026-09-01
+R0072,P012,LEGACY,needs_review,"[""invalid_zip"", ""possible_duplicate""]",R0072,P012,4082 Ash Ln,Atlanta,GA,3036,Single Family,3,3,2838,1982,5545,255000,416000,46000,3690,13,Pending,LEGACY,2026-05-28
+R0073,P013,county_records,needs_review,"[""possible_duplicate""]",R0073,P013,3240 Elm Ct,Kansas City,MO,64167,Single Family,3,2,1071,1967,10912,128000,171000,23000,1120,24,Active,county_records,2026-07-10
+R0074,P036,Partner Feed,new,[],R0074,P036,9317 Poplar Ave,Atlanta,GA,30372,Duplex,5,1,2665,1967,7502,153000,165000,36000,1750,52,Active,Partner Feed,2026-08-08
+R0075,P025,agent spreadsheet,needs_review,"[""possible_duplicate""]",R0075,P025,5244 Sycamore St,Kansas Cty,MO,64148,Townhouse,2,2.5,3055,1980,9067,218000,326000,39000,2490,86,Pending,agent spreadsheet,2026-06-15
+R0076,P102,agent spreadsheet,new,[],R0076,P102,4991 Elm Dr,Houston,TX,77040,Townhouse,3,1.5,3059,1955,5290,321000,446000,31000,3490,11,Pending,agent spreadsheet,2026-11-19
+R0077,P112,Partner Feed,new,[],R0077,P112,8892 Birch Ct,Ft Worth,TX,76147,Townhouse,3,1,2320,1999,9925,340000,449000,56000,3900,74,Active,Partner Feed,2026-11-27
+R0078,P100,county_records,needs_review,"[""missing_zip"", ""missing_baths""]",R0078,P100,2931 Ash Ln,Atlanta,GA,,Single Family,3,,2838,1982,5545,270000,416000,46000,3690,13,Pending,county_records,2026-07-14
+R0079,P048,Partner Feed,needs_review,"[""suspicious_sqft""]",R0079,P048,8362 Juniper Dr,Houston,TX,77025,Duplex,4,3,45000,1968,6184,194000,357000,42000,3070,60,New,Partner Feed,2026-04-25
+R0080,P087,manual entry,new,[],R0080,P087,8107 Cedar St,Atlanta,GA,30372,Duplex,5,1,2665,1967,7502,153000,165000,36000,1750,52,Active,manual entry,2026-08-25
+R0081,P092,Partner Feed,new,[],R0081,P092,8710 Magnolia Dr,Houston,TX,77099,Single Family,3,1.5,1575,2007,10267,94000,152000,11000,1620,5,Pending,Partner Feed,2026-04-16
+R0082,P078,manual entry,needs_review,"[""invalid_zip""]",R0082,P078,6509 Juniper Blvd,Kansas City,MO,6414,Single Family,2,2,1936,2013,4958,213000,286000,36000,2840,75,New,manual entry,2026-03-24
+R0083,P019,county_records,needs_review,"[""possible_duplicate""]",R0083,P019,5718 Elm Blvd,Fort Worth,TX,76191,Single Family,3,2,1322,1968,12280,428000,520000,70000,3670,63,Active,county_records,2026-07-03
+R0084,P082,LEGACY,needs_review,"[""missing_zip""]",R0084,P082,6314 Magnolia Ct,Fort Worth,TX,,Townhouse,3,1,2320,1999,9925,340000,449000,56000,3900,74,Active,LEGACY,2026-09-04
+R0085,P017,LEGACY,needs_review,"[""possible_duplicate""]",R0085,P017,2245 SYCAMORE BLVD,Kansas City,MO,64148,Duplex,4,2.5,3165,1995,9180,166000,273000,20000,2000,10,Active,LEGACY,2026-02-03
+R0086,P007,agent spreadsheet,needs_review,"[""possible_duplicate""]",R0086,P007,6353 Hickory Ln,Fort Worth,TX,76177,Single Family,5,1,1299,1974,13064,287000,461000,37000,2910,2,Active,agent spreadsheet,2026-03-09
+R0087,P006,LEGACY,needs_review,"[""missing_baths"", ""possible_duplicate""]",R0087,P006,9678 Magnolia Ct,Atlanta,GA,30361,Single Family,4,,2470,2013,7593,144000,213000,27000,1850,18,New,LEGACY,2026-04-20
+R0088,P040,county_records,needs_review,"[""invalid_zip""]",R0088,P040,3422 Cedar Ct,Memphis,TN,381748635,Single Family,2,2,2630,1975,8889,240000,372000,41000,2720,82,New,county_records,2026-02-28
+R0089,P013,LEGACY,needs_review,"[""suspicious_price"", ""possible_duplicate""]",R0089,P013,3240 Elm Ct,Kansas City,MO,64167,Single Family,3,2,1071,1967,10912,9999999,171000,23000,1120,24,Active,LEGACY,2026-12-25
+R0090,P081,agent spreadsheet,needs_review,"[""missing_beds""]",R0090,P081,5755 Ash Ave,Houston,TX,77025,Duplex,,3,872,1968,6184,194000,357000,42000,3070,60,New,agent spreadsheet,2026-09-09
+R0091,P005,county_records,needs_review,"[""possible_duplicate""]",R0091,P005,626 ASH DR,Houston,TX,77061,Single Family,3,2,1955,1983,5084,373000,490000,64000,3500,28,New,county_records,2026-07-08
+R0092,P114,Partner Feed,needs_review,"[""missing_baths""]",R0092,P114,7894 Juniper Blvd,Atlanta,GA,30372,Duplex,5,,2665,1967,7502,153000,165000,36000,1750,52,Active,Partner Feed,2026-01-28
+R0093,P016,county_records,needs_review,"[""invalid_zip"", ""possible_duplicate""]",R0093,P016,3954 MAGNOLIA ST,Memphis,TN,3818,Single Family,2,1,2802,1975,13485,137000,169000,21000,1520,77,Active,county_records,2026-01-09
+R0094,P027,manual entry,needs_review,"[""missing_zip"", ""possible_duplicate""]",R0094,P027,2881 Sycamore St,Atlanta,GA,,Townhouse,3,2.5,2169,2014,9491,271000,366000,39000,3650,12,Active,manual entry,2026-09-17
+R0095,P033,Partner Feed,new,[],R0095,P033,7326 Walnut Ln,Fort Worth,TX,76177,Single Family,5,1,1299,1974,13064,287000,461000,37000,2910,2,Active,Partner Feed,2026-04-17
+R0096,P015,manual entry,needs_review,"[""missing_baths"", ""possible_duplicate""]",R0096,P015,8074 Cedar Ave,Kansas City,MO,64147,Single Family,2,,1936,2013,4958,213000,286000,36000,2840,75,New,manual entry,2026-05-13
+R0097,P106,LEGACY,needs_review,"[""missing_zip""]",R0097,P106,2970 Sycamore Blvd,Fort Worth,TX,,Townhouse,2,2.5,1723,1988,12666,159000,207000,29000,1620,2,New,LEGACY,2026-07-10
+R0098,P116,manual entry,new,[],R0098,P116,5970 Poplar St,Dallas,TX,75236,Single Family,5,2,3113,1973,5684,189000,360000,27000,3840,46,New,manual entry,2026-08-28
+R0099,P046,Partner Feed,needs_review,"[""invalid_zip""]",R0099,P046,4009 Pine St,Indianapolis,IN,4621,Single Family,2,1.5,1770,1963,5104,187000,313000,21000,2220,5,Active,Partner Feed,2026-03-21
+R0100,P058,manual entry,needs_review,"[""missing_beds""]",R0100,P058,2581 Mesquite Ln,Atlanta,GA,30362,Single Family,,3,2838,1982,5545,255000,416000,46000,3690,13,Pending,manual entry,2026-03-11
+R0101,P042,agent spreadsheet,needs_review,"[""invalid_zip"", ""missing_beds""]",R0101,P042,186 PINE LN,Dallas,TX,7523,Single Family,,1.5,2035,1965,5169,147000,259000,21000,2630,78,Active,agent spreadsheet,2026-02-18
+R0102,P099,LEGACY,needs_review,"[""suspicious_price""]",R0102,P099,234 Poplar St,Houston,TX,77098,Single Family,3,3,2796,1976,9107,12,275000,41000,1940,52,Active,LEGACY,2026-07-03
+R0103,P031,manual entry,needs_review,"[""suspicious_price""]",R0103,P031,6819 Oak Ave,Houston,TX,77061,Single Family,3,2,1955,1983,5084,9999999,490000,64000,3500,28,New,manual entry,2026-09-07
+R0104,P023,agent spreadsheet,needs_review,"[""possible_duplicate""]",R0104,P023,1238 Ash Dr,Atlanta,GA,30354,Townhouse,5,2,2282,1994,10548,134000,256000,16000,1960,87,New,agent spreadsheet,2026-03-08
+R0105,P006,county_records,needs_review,"[""possible_duplicate""]",R0105,P006,9678 Magnolia Ct,Atlanta,GA,30361,Single Family,4,2,2470,2013,7593,144000,213000,27000,1850,18,New,county_records,2026-04-25
+R0106,P118,LEGACY,new,[],R0106,P118,3466 Willow Ct,Dallas,TX,75236,Single Family,4,1.5,2035,1965,5169,147000,259000,21000,2630,78,Active,LEGACY,2026-05-26
+R0107,P044,agent spreadsheet,new,[],R0107,P044,1791 WALNUT DR,Fort Worth,TX,76147,Townhouse,3,1,2320,1999,9925,340000,449000,56000,3900,74,Active,agent spreadsheet,2026-03-21
+R0108,P014,Partner Feed,needs_review,"[""invalid_zip"", ""possible_duplicate""]",R0108,P014,3973 Cedar Ln,Atlanta,GA,303723165,Duplex,5,1,2665,1967,7502,153000,165000,36000,1750,52,Active,Partner Feed,2026-08-27
+R0109,P091,manual entry,needs_review,"[""missing_zip""]",R0109,P091,4451 Sycamore Ct,Fort Worth,TX,,Townhouse,4,2,1983,1960,4158,106000,141000,17000,1030,15,Active,manual entry,2026-01-08
+R0110,P102,LEGACY,needs_review,"[""missing_baths""]",R0110,P102,1840 Walnut Ave,Kansas City,MO,64148,Duplex,4,,3165,1995,9180,166000,273000,20000,2000,10,Active,LEGACY,2026-06-06
+R0111,P081,LEGACY,needs_review,"[""suspicious_sqft""]",R0111,P081,8229 Oak Ln,Atlanta,GA,30346,Townhouse,3,2.5,120,2014,9491,271000,366000,39000,3650,12,Active,LEGACY,2026-08-18
+R0112,P081,LEGACY,new,[],R0112,P081,5544 Poplar Ct,Fort Worth,TX,76114,Single Family,2,3,1976,1986,5535,156000,254000,25000,2660,28,Active,LEGACY,2026-04-23
+R0113,P014,manual entry,needs_review,"[""possible_duplicate""]",R0113,P014,3973 Cedar Ln,Atlanta,GA,30372,Duplex,5,1,2665,1967,7502,153000,165000,36000,1750,52,Active,manual entry,2026-06-21
+R0114,P006,Partner Feed,needs_review,"[""missing_sqft"", ""suspicious_price"", ""possible_duplicate""]",R0114,P006,9678 Magnolia Ct,Atlanta,GA,30361,Single Family,4,2,,2013,7593,1200,213000,27000,1850,18,New,Partner Feed,2026-11-19
+R0115,P051,LEGACY,needs_review,"[""missing_beds""]",R0115,P051,8264 BIRCH LN,Fort Worth,TX,76177,Single Family,,1,1299,1974,13064,287000,461000,37000,2910,2,Active,LEGACY,2026-08-10
+R0116,P057,manual entry,new,[],R0116,P057,3491 Ash St,Kansas City,MO,64148,Duplex,4,2,3120,1971,12977,176000,238000,22000,2320,1,Active,manual entry,2026-02-22
+R0117,P025,LEGACY,needs_review,"[""possible_duplicate""]",R0117,P025,5244 Sycamore St,Kansas Cty,MO,64148,Townhouse,2,2.5,3055,1980,9067,218000,326000,39000,2490,86,Pending,LEGACY,2026-07-10
+R0118,P014,county_records,needs_review,"[""missing_beds"", ""possible_duplicate""]",R0118,P014,3973 Cedar Ln,Atlanta,GA,30372,Duplex,,1,2665,1967,7502,153000,165000,36000,1750,52,Active,county_records,2026-09-13
+R0119,P001,county_records,new,[],R0119,P001,1525 HICKORY LN,Ft Worth,TX,76114,Single Family,2,3,1976,1986,5535,156000,254000,25000,2660,28,Active,county_records,2026-06-14
+R0120,P090,county_records,new,[],R0120,P090,3535 Juniper Dr,Dallas,TX,75224,Duplex,2,2,1581,1988,13446,95000,159000,12000,1580,25,Active,county_records,2026-07-26
+R0121,P021,manual entry,needs_review,"[""missing_sqft"", ""possible_duplicate""]",R0121,P021,754 Mesquite Dr,Dallas,TX,75236,Single Family,5,2,,1973,5684,189000,360000,27000,3840,46,New,manual entry,2026-10-15
+R0122,P001,manual entry,needs_review,"[""possible_duplicate""]",R0122,P001,1525 Hickory Ln,Fort Worth,TX,76114,Single Family,2,3,1976,1986,5535,156000,254000,25000,2660,28,Active,manual entry,2026-08-08
+R0123,P009,Partner Feed,needs_review,"[""possible_duplicate""]",R0123,P009,5139 Elm St,Houston,TX,77040,Townhouse,3,1.5,3059,1955,5290,321000,446000,31000,3490,11,Pending,Partner Feed,2026-10-07
+R0124,P024,county_records,needs_review,"[""possible_duplicate""]",R0124,P024,7250 Hickory Ct,Dallas,TX,75224,Duplex,2,2,1581,1988,13446,95000,159000,12000,1580,25,Active,county_records,2026-10-15
+R0125,P009,LEGACY,needs_review,"[""possible_duplicate""]",R0125,P009,5139 Elm St,Houston,TX,77040,Townhouse,3,1.5,3059,1955,5290,321000,446000,31000,3490,11,Pending,LEGACY,2026-10-10
+R0126,P112,manual entry,needs_review,"[""invalid_zip""]",R0126,P112,5235 Hickory Ln,Kansas City,MO,6414,Duplex,4,2.5,3165,1995,9180,166000,273000,20000,2000,10,Active,manual entry,2026-02-19
+R0127,P004,manual entry,needs_review,"[""suspicious_price"", ""possible_duplicate""]",R0127,P004,2765 Walnut Dr,Dallas,TX,75236,Single Family,4,1.5,2035,1965,5169,1200,259000,21000,2630,78,Active,manual entry,2026-11-05
+R0128,P004,county_records,needs_review,"[""possible_duplicate""]",R0128,P004,2765 Walnut Dr,Dallas,TX,75236,Single Family,4,1.5,2035,1965,5169,147000,259000,21000,2630,78,Active,county_records,2026-06-12
+R0129,P033,county_records,needs_review,"[""suspicious_sqft""]",R0129,P033,4044 Elm St,Fort Worth,TX,76164,Townhouse,4,2,45000,1960,4158,106000,141000,17000,1030,15,Active,county_records,2026-01-28
+R0130,P043,agent spreadsheet,new,[],R0130,P043,7262 Elm St,Atlanta,GA,30353,Single Family,4,3,3082,2008,6547,184000,252000,33000,1520,28,Active,agent spreadsheet,2026-06-08
+R0131,P025,Partner Feed,new,[],R0131,P025,5244 Sycamore St,Kansas City,MO,64148,Townhouse,2,2.5,3055,1980,9067,218000,326000,39000,2490,86,Pending,Partner Feed,2026-12-04
+R0132,P068,manual entry,new,[],R0132,P068,3937 Poplar Blvd,Kansas Cty,MO,64148,Duplex,4,2.5,3165,1995,9180,166000,273000,20000,2000,10,Active,manual entry,2026-05-10
+R0133,P015,agent spreadsheet,needs_review,"[""missing_baths"", ""possible_duplicate""]",R0133,P015,8074 CEDAR AVE,Kansas City,MO,64147,Single Family,2,,1936,2013,4958,213000,286000,36000,2840,75,New,agent spreadsheet,2026-04-11
+R0134,P012,agent spreadsheet,needs_review,"[""possible_duplicate""]",R0134,P012,4082 ASH LN,Atlanta,GA,30362,Single Family,3,3,2838,1982,5545,255000,416000,46000,3690,13,Pending,agent spreadsheet,2026-08-26
+R0135,P054,county_records,needs_review,"[""missing_baths""]",R0135,P054,9699 Sycamore Ln,Atlanta,GA,30372,Duplex,5,,2665,1967,7502,153000,165000,36000,1750,52,Active,county_records,2026-06-13
+R0136,P045,agent spreadsheet,new,[],R0136,P045,4490 Ash Ct,Fort Worth,TX,76191,Single Family,3,2,1322,1968,12280,428000,520000,70000,3670,63,Active,agent spreadsheet,2026-05-08
+R0137,P106,Partner Feed,needs_review,"[""missing_baths""]",R0137,P106,7138 Magnolia St,Kansas City,MO,64147,Single Family,2,,1936,2013,4958,229000,286000,36000,2840,75,New,Partner Feed,2026-11-09
+R0138,P071,manual entry,new,[],R0138,P071,4545 POPLAR ST,Indianapolis,IN,46291,Single Family,4,3,2917,2009,12540,322000,420000,53000,3520,63,Active,manual entry,2026-05-15
+R0139,P018,Partner Feed,needs_review,"[""possible_duplicate""]",R0139,P018,2685 Juniper Ct,Fort Worth,TX,76148,Townhouse,2,2.5,1723,1988,12666,159000,207000,29000,1620,2,New,Partner Feed,2026-02-20
+R0140,P015,LEGACY,needs_review,"[""missing_baths"", ""missing_sqft"", ""possible_duplicate""]",R0140,P015,8074 Cedar Ave,Kansas City,MO,64147,Single Family,2,,,2013,4958,213000,286000,36000,2840,75,New,LEGACY,2026-12-24
+R0141,P014,agent spreadsheet,needs_review,"[""possible_duplicate""]",R0141,P014,3973 Cedar Ln,Atlanta,GA,30372,Duplex,5,1,2665,1967,7502,153000,165000,36000,1750,52,Active,agent spreadsheet,2026-12-15
+R0142,P028,LEGACY,needs_review,"[""missing_zip"", ""possible_duplicate""]",R0142,P028,7562 Magnolia Blvd,Atlanta,GA,,Single Family,5,1.5,1453,1958,10291,106000,163000,15000,1600,64,Pending,LEGACY,2026-02-12
+R0143,P066,agent spreadsheet,needs_review,"[""missing_baths""]",R0143,P066,1630 Sycamore Dr,Atlanta,GA,30383,Single Family,5,,1453,1958,10291,106000,163000,15000,1600,64,Pending,agent spreadsheet,2026-12-03
+R0144,P064,LEGACY,needs_review,"[""invalid_zip""]",R0144,P064,5812 Poplar St,Kansas City,MO,6414,Single Family,2,2,1936,2013,4958,213000,286000,36000,2840,75,New,LEGACY,2026-03-14
+R0145,P067,LEGACY,new,[],R0145,P067,2399 Cedar Dr,Memphis,TN,38182,Single Family,2,1,2802,1975,13485,137000,169000,21000,1520,77,Active,LEGACY,2026-11-14
+R0146,P098,agent spreadsheet,needs_review,"[""missing_zip""]",R0146,P098,4236 Poplar Dr,Fort Worth,TX,,Townhouse,4,2,1983,1960,4158,106000,141000,17000,1030,15,Active,agent spreadsheet,2026-11-03
+R0147,P021,county_records,needs_review,"[""possible_duplicate""]",R0147,P021,754 Mesquite Dr,Dallas,TX,75236,Single Family,5,2,3113,1973,5684,189000,360000,27000,3840,46,New,county_records,2026-08-16
+R0148,P019,Partner Feed,needs_review,"[""possible_duplicate""]",R0148,P019,5718 Elm Blvd,Fort Worth,TX,76191,Single Family,3,2,1322,1968,12280,428000,520000,70000,3670,63,Active,Partner Feed,2026-02-14
+R0149,P042,agent spreadsheet,new,[],R0149,P042,9162 Juniper St,Indianapolis,IN,46217,Single Family,2,1.5,1770,1963,5104,187000,313000,21000,2220,5,Active,agent spreadsheet,2026-12-07
+R0150,P008,county_records,needs_review,"[""possible_duplicate""]",R0150,P008,8302 Ash Ave,Memphis,TN,38174,Single Family,2,2,2630,1975,8889,240000,372000,41000,2720,82,New,county_records,2026-08-18
+R0151,P013,manual entry,needs_review,"[""possible_duplicate""]",R0151,P013,3240 Elm Ct,Kansas City,MO,64167,Single Family,3,2,1071,1967,10912,128000,171000,23000,1120,24,Active,manual entry,2026-01-15
+R0152,P018,LEGACY,needs_review,"[""possible_duplicate""]",R0152,P018,2685 Juniper Ct,Fort Worth,TX,76148,Townhouse,2,2.5,1723,1988,12666,159000,207000,29000,1620,2,New,LEGACY,2026-03-03
+R0153,P062,manual entry,new,[],R0153,P062,5917 CEDAR BLVD,Kansas City,MO,64148,Townhouse,2,2.5,3055,1980,9067,218000,326000,39000,2490,86,Pending,manual entry,2026-04-09
+R0154,P120,county_records,needs_review,"[""missing_beds"", ""suspicious_price""]",R0154,P120,7268 Willow Ave,Houston,TX,77098,Single Family,,3,2796,1976,9107,9999999,275000,41000,1940,52,Active,county_records,2026-03-23
+R0155,P033,manual entry,needs_review,"[""missing_zip""]",R0155,P033,8774 WILLOW DR,Fort Worth,TX,,Single Family,2,3,1976,1986,5535,156000,254000,25000,2660,28,Active,manual entry,2026-04-05
+R0156,P062,manual entry,needs_review,"[""missing_beds""]",R0156,P062,9862 Poplar St,Kansas City,MO,64148,Townhouse,,2.5,3055,1980,9067,220000,326000,39000,2490,86,Pending,manual entry,2026-09-11
+R0157,P005,manual entry,needs_review,"[""possible_duplicate""]",R0157,P005,626 Ash Dr,Houston,TX,77061,Single Family,3,2,1955,1983,5084,373000,490000,64000,3500,28,New,manual entry,2026-09-12
+R0158,P106,county_records,needs_review,"[""invalid_zip"", ""missing_baths""]",R0158,P106,4341 Mesquite Street,Fort Worth,TX,761918265,Single Family,3,,1322,1968,12280,428000,520000,70000,3670,63,Active,county_records,2026-03-02
+R0159,P003,county_records,needs_review,"[""invalid_zip"", ""missing_beds"", ""missing_baths"", ""possible_duplicate""]",R0159,P003,6302 Maple Ct,Fort Worth,TX,761476096,Townhouse,,,2320,1999,9925,340000,449000,56000,3900,74,Active,county_records,2026-04-23
+R0160,P017,manual entry,needs_review,"[""possible_duplicate""]",R0160,P017,2245 Sycamore Blvd,Kansas City,MO,64148,Duplex,4,2.5,3165,1995,9180,166000,273000,20000,2000,10,Active,manual entry,2026-11-12
+R0161,P052,manual entry,new,[],R0161,P052,4097 Birch Ave,Houston,TX,77099,Single Family,3,1.5,1575,2007,10267,94000,152000,11000,1620,5,Pending,manual entry,2026-12-01
+R0162,P025,county_records,new,[],R0162,P025,5244 Sycamore Street,Kansas City,MO,64148,Townhouse,2,2.5,3055,1980,9067,206000,326000,39000,2490,86,Pending,county_records,2026-03-11
+R0163,P003,Partner Feed,needs_review,"[""possible_duplicate""]",R0163,P003,6302 Maple Ct,Fort Worth,TX,76147,Townhouse,3,1,2320,1999,9925,340000,449000,56000,3900,74,Active,Partner Feed,2026-10-20
+R0164,P015,county_records,needs_review,"[""possible_duplicate""]",R0164,P015,8074 Cedar Ave,Kansas City,MO,64147,Single Family,2,2,1936,2013,4958,213000,286000,36000,2840,75,New,county_records,2026-06-23
+R0165,P022,manual entry,needs_review,"[""missing_baths"", ""missing_sqft"", ""possible_duplicate""]",R0165,P022,4166 Pine Ave,Houston,TX,77099,Single Family,3,,,2007,10267,94000,152000,11000,1620,5,Pending,manual entry,2026-10-20
+R0166,P101,agent spreadsheet,needs_review,"[""missing_zip""]",R0166,P101,4597 Cedar Blvd,Dallas,TX,,Single Family,5,2,3113,1973,5684,189000,360000,27000,3840,46,New,agent spreadsheet,2026-10-11
+R0167,P026,agent spreadsheet,needs_review,"[""invalid_zip"", ""suspicious_price"", ""suspicious_sqft"", ""possible_duplicate""]",R0167,P026,2952 Hickory Ct,Kansas City,MO,6414,Duplex,4,2,120,1971,12977,12,238000,22000,2320,1,Active,agent spreadsheet,2026-10-24
+R0168,P099,agent spreadsheet,needs_review,"[""invalid_zip"", ""missing_baths""]",R0168,P099,7859 Elm Ave,Kansas City,MO,6414,Townhouse,2,,3055,1980,9067,218000,326000,39000,2490,86,Pending,agent spreadsheet,2026-09-04
+R0169,P049,agent spreadsheet,needs_review,"[""missing_beds""]",R0169,P049,1137 Cedar Ln,Memphis,TN,38182,Single Family,,1,2802,1975,13485,137000,169000,21000,1520,77,Active,agent spreadsheet,2026-04-03
+R0170,P028,county_records,needs_review,"[""possible_duplicate""]",R0170,P028,7562 Magnolia Blvd,Atlanta,GA,30383,Single Family,5,1.5,1453,1958,10291,103000,163000,15000,1600,64,Pending,county_records,2026-06-13
+R0171,P031,manual entry,new,[],R0171,P031,473 Pine Ln,Atlanta,GA,30346,Townhouse,3,2.5,2169,2014,9491,271000,366000,39000,3650,12,Active,manual entry,2026-11-02
+R0172,P032,agent spreadsheet,needs_review,"[""invalid_zip""]",R0172,P032,4107 Oak Ln,Atlanta,GA,3035,Single Family,4,3,3082,2008,6547,184000,252000,33000,1520,28,Active,agent spreadsheet,2026-04-11
+R0173,P063,manual entry,new,[],R0173,P063,150 Willow Ave,Kansas City,MO,64167,Single Family,3,2,1071,1967,10912,138000,171000,23000,1120,24,Active,manual entry,2026-03-06
+R0174,P029,LEGACY,new,[],R0174,P029,923 Birch Avenue,Houston,TX,77025,Duplex,4,3,872,1968,6184,194000,357000,42000,3070,60,New,LEGACY,2026-08-26
+R0175,P070,LEGACY,needs_review,"[""missing_baths""]",R0175,P070,6624 Willow Blvd,Fort Worth,TX,76147,Townhouse,3,,2320,1999,9925,340000,449000,56000,3900,74,Active,LEGACY,2026-03-12
+R0176,P002,manual entry,needs_review,"[""possible_duplicate""]",R0176,P002,2716 Willow Ln,Atlanta,GA,30353,Single Family,4,3,3082,2008,6547,184000,252000,33000,1520,28,Active,manual entry,2026-05-13
+R0177,P081,manual entry,new,[],R0177,P081,1361 Pine Avenue,Kansas City,MO,64148,Townhouse,2,2.5,3055,1980,9067,218000,326000,39000,2490,86,Pending,manual entry,2026-02-24
+R0178,P083,Partner Feed,needs_review,"[""invalid_zip""]",R0178,P083,1072 Pine Blvd,Kansas City,MO,6414,Townhouse,2,2.5,3055,1980,9067,218000,326000,39000,2490,86,Pending,Partner Feed,2026-05-21
+R0179,P020,agent spreadsheet,needs_review,"[""possible_duplicate""]",R0179,P020,7340 Birch Blvd,Fort Worth,TX,76164,Townhouse,4,2,1983,1960,4158,106000,141000,17000,1030,15,Active,agent spreadsheet,2026-12-13
+R0180,P031,Partner Feed,needs_review,"[""invalid_zip""]",R0180,P031,6857 Cedar Blvd,Kansas City,MO,6414,Townhouse,2,2.5,3055,1980,9067,224000,326000,39000,2490,86,Pending,Partner Feed,2026-01-01
+R0181,P118,LEGACY,new,[],R0181,P118,894 Oak St,Houston,TX,77025,Duplex,4,3,872,1968,6184,194000,357000,42000,3070,60,New,LEGACY,2026-05-21
+R0182,P016,agent spreadsheet,new,[],R0182,P016,3954 Magnolia Street,Memphis,TN,38182,Single Family,2,1,2802,1975,13485,137000,169000,21000,1520,77,Active,agent spreadsheet,2026-01-20
+R0183,P096,manual entry,new,[],R0183,P096,8822 Juniper Blvd,Kansas Cty,MO,64148,Duplex,4,2.5,3165,1995,9180,166000,273000,20000,2000,10,Active,manual entry,2026-11-23
+R0184,P012,Partner Feed,needs_review,"[""possible_duplicate""]",R0184,P012,4082 Ash Ln,Atlanta,GA,30362,Single Family,3,3,2838,1982,5545,255000,416000,46000,3690,13,Pending,Partner Feed,2026-10-03
+R0185,P047,county_records,new,[],R0185,P047,7189 Birch St,Kansas City,MO,64148,Townhouse,2,2.5,3055,1980,9067,218000,326000,39000,2490,86,Pending,county_records,2026-05-03
+R0186,P022,Partner Feed,needs_review,"[""missing_sqft"", ""possible_duplicate""]",R0186,P022,4166 PINE AVE,Houston,TX,77099,Single Family,3,1.5,,2007,10267,94000,152000,11000,1620,5,Pending,Partner Feed,2026-08-23
+R0187,P007,county_records,needs_review,"[""suspicious_sqft"", ""possible_duplicate""]",R0187,P007,6353 Hickory Ln,Fort Worth,TX,76177,Single Family,5,1,120,1974,13064,287000,461000,37000,2910,2,Active,county_records,2026-10-19
