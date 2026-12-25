@@ -1,5 +1,5 @@
 
-import { Component, OnInit } from '@angular/core';
+import { Component, OnInit, NgZone } from '@angular/core';
 
 interface ReviewItem {
   id: number;
@@ -39,8 +39,10 @@ export class App implements OnInit {
   reviews: ReviewItem[] = [];
   reviewCount = 0;
 
+  constructor(private readonly zone: NgZone) {}
+
   ngOnInit(): void {
-    this.loadReviews();
+    void this.loadReviews();
   }
 
   get issueEntries(): [string, number][] {
@@ -81,16 +83,22 @@ export class App implements OnInit {
         throw new Error(data.error || 'Upload failed.');
       }
 
-      this.batchId = data.batch_id;
-      this.summary = data.summary;
-      this.success = `Successfully imported ${data.total_rows} records.`;
-      this.selectedFile = null;
+      this.zone.run(() => {
+        this.batchId = data.batch_id;
+        this.summary = data.summary;
+        this.success = `Successfully imported ${data.total_rows} records.`;
+        this.selectedFile = null;
+      });
 
       await this.loadReviews();
     } catch (err) {
-      this.error = err instanceof Error ? err.message : 'Upload failed.';
+      this.zone.run(() => {
+        this.error = err instanceof Error ? err.message : 'Upload failed.';
+      });
     } finally {
-      this.loading = false;
+      this.zone.run(() => {
+        this.loading = false;
+      });
     }
   }
 
@@ -103,14 +111,25 @@ export class App implements OnInit {
       }
 
       const data = await response.json();
-      this.reviews = data.results ?? [];
-      this.reviewCount = data.count ?? 0;
+
+      this.zone.run(() => {
+        this.reviews = data.results ?? [];
+        this.reviewCount = data.count ?? 0;
+      });
+
     } catch (err) {
-      this.error = err instanceof Error ? err.message : 'Could not load reviews.';
+      this.zone.run(() => {
+        this.error = err instanceof Error
+          ? err.message
+          : 'Could not load reviews.';
+      });
     }
   }
 
-  async resolveReview(item: ReviewItem, action: 'approve' | 'reject'): Promise<void> {
+  async resolveReview(
+    item: ReviewItem,
+    action: 'approve' | 'reject'
+  ): Promise<void> {
     this.error = '';
     this.success = '';
 
@@ -130,10 +149,16 @@ export class App implements OnInit {
         throw new Error(data.error || 'Could not save decision.');
       }
 
-      this.success = `Review ${item.record_id}: ${action} saved.`;
+      this.zone.run(() => {
+        this.success = `Review ${item.record_id}: ${action} saved.`;
+      });
+
       await this.loadReviews();
+
     } catch (err) {
-      this.error = err instanceof Error ? err.message : 'Decision failed.';
+      this.zone.run(() => {
+        this.error = err instanceof Error ? err.message : 'Decision failed.';
+      });
     }
   }
 
@@ -151,9 +176,15 @@ export class App implements OnInit {
     }
 
     const currentValue = item.normalized_data[field] ?? '';
-    const value = window.prompt(`Enter the corrected value for ${field}:`, String(currentValue));
+    const value = window.prompt(
+      `Enter the corrected value for ${field}:`,
+      String(currentValue)
+    );
 
     if (value === null) return;
+
+    this.error = '';
+    this.success = '';
 
     try {
       const response = await fetch(
@@ -175,10 +206,16 @@ export class App implements OnInit {
         throw new Error(data.error || 'Could not save edit.');
       }
 
-      this.success = `Updated ${field} for ${item.record_id}.`;
+      this.zone.run(() => {
+        this.success = `Updated ${field} for ${item.record_id}.`;
+      });
+
       await this.loadReviews();
+
     } catch (err) {
-      this.error = err instanceof Error ? err.message : 'Edit failed.';
+      this.zone.run(() => {
+        this.error = err instanceof Error ? err.message : 'Edit failed.';
+      });
     }
   }
 
@@ -206,11 +243,19 @@ export class App implements OnInit {
       link.click();
 
       URL.revokeObjectURL(url);
-      this.success = 'Your CSV export is ready.';
+
+      this.zone.run(() => {
+        this.success = 'Your CSV export is ready.';
+      });
+
     } catch (err) {
-      this.error = err instanceof Error ? err.message : 'Export failed.';
+      this.zone.run(() => {
+        this.error = err instanceof Error ? err.message : 'Export failed.';
+      });
     } finally {
-      this.exporting = false;
+      this.zone.run(() => {
+        this.exporting = false;
+      });
     }
   }
 
