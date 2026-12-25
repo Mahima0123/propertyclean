@@ -179,7 +179,7 @@ def export_batch(request, batch_id):
     data_fields = []
     for record in records:
         for field in record.normalized_data:
-            if field not in data_fields:
+            if field not in data_fields and field not in standard_fields:
                 data_fields.append(field)
 
     headers = standard_fields + data_fields

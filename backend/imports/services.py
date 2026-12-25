@@ -77,9 +77,16 @@ def analyze_row(raw):
     normalized["address"] = clean_text(raw.get("address"))
     normalized["city"] = clean_text(raw.get("city")).title()
     normalized["state"] = clean_text(raw.get("state")).upper()
-    normalized["zip"] = re.sub(
-        r"\D", "", clean_text(raw.get("zip"))
-    )
+    
+    zip_raw = clean_text(raw.get("zip"))
+    zip_digits = re.sub(r"\D", "", zip_raw)
+
+    if len(zip_digits) == 5:
+        normalized["zip"] = zip_digits
+    elif len(zip_digits) == 9:
+        normalized["zip"] = f"{zip_digits[:5]}-{zip_digits[5:]}"
+    else:
+        normalized["zip"] = zip_raw
 
     # Parse numeric fields without inventing missing values.
     for column in NUMERIC_COLUMNS:
@@ -94,7 +101,7 @@ def analyze_row(raw):
 
     if not normalized.get("zip"):
         flags.append("missing_zip")
-    elif len(normalized["zip"]) != 5:
+    elif not re.fullmatch(r"\d{5}(-\d{4})?", normalized["zip"]):
         flags.append("invalid_zip")
 
     for column in ("beds", "baths", "sqft"):
@@ -146,6 +153,17 @@ def process_csv_upload(uploaded_file):
 
     for raw in frame.to_dict(orient="records"):
         normalized, flags, record_id, incoming_id, source_name = analyze_row(raw)
+        # Final ZIP normalization before persistence.
+        zip_raw = clean_text(raw.get("zip"))
+        zip_digits = re.sub(r"\D", "", zip_raw)
+
+        if len(zip_digits) == 9:
+            normalized["zip"] = f"{zip_digits[:5]}-{zip_digits[5:]}"
+        elif len(zip_digits) == 5:
+            normalized["zip"] = zip_digits
+
+        if normalized.get("zip") and re.fullmatch(r"\d{5}(-\d{4})?", normalized["zip"]):
+            flags = [f for f in flags if f != "invalid_zip"]
 
         # Address + city + state is a candidate matching key.
         # Incoming IDs are not trusted as unique property identifiers.
