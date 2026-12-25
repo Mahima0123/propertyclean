@@ -12,7 +12,9 @@ from .models import (
     SourceRecord,
 )
 from .services import process_csv_upload
+import logging
 
+logger = logging.getLogger(__name__)
 
 @csrf_exempt
 @require_http_methods(["POST"])
@@ -36,8 +38,9 @@ def upload_csv(request):
     except ValueError as exc:
         return JsonResponse({"error": str(exc)}, status=400)
     except Exception:
+        logger.exception("PROPERTYTRUST CSV IMPORT FAILED")
         return JsonResponse(
-            {"error": "The import failed. No partial import was saved."},
+            {"error": "The import failed. Check backend logs for details."},
             status=500,
         )
 
