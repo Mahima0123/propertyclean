@@ -1,4 +1,3 @@
-
 <div class="app-shell">
   <header class="topbar">
     <a class="brand" href="/">
@@ -37,7 +36,9 @@
       <div>
         <p class="eyebrow">01 / IMPORT DATA</p>
         <h2>Upload property records</h2>
-        <p class="muted">Select a CSV file to start a new data quality analysis.</p>
+        <p class="muted">
+          Select a CSV file to start a new data quality analysis.
+        </p>
       </div>
 
       <div class="upload-controls">
@@ -70,9 +71,6 @@
             <p class="eyebrow">02 / IMPORT OVERVIEW</p>
             <h2>Data quality summary</h2>
           </div>
-          <button class="secondary-button" (click)="exportCsv()" [disabled]="exporting">
-            {{ exporting ? 'Preparing...' : '↓ Export cleaned CSV' }}
-          </button>
         </div>
 
         <div class="metrics-grid">
@@ -126,16 +124,36 @@
         <div>
           <p class="eyebrow">03 / HUMAN VALIDATION</p>
           <h2>Review queue</h2>
-          <p class="muted">Investigate flagged records and make explicit decisions.</p>
+          <p class="muted">
+            Investigate flagged records and make explicit decisions.
+          </p>
         </div>
-        <button class="secondary-button" (click)="loadReviews()">↻ Refresh</button>
+
+        <div class="upload-controls">
+          <button
+            class="secondary-button"
+            (click)="exportCsv()"
+            [disabled]="exporting || !batchId"
+          >
+            {{ exporting ? 'Preparing...' : '↓ Export CSV' }}
+          </button>
+
+          <button
+            class="secondary-button"
+            (click)="loadReviews()"
+          >
+            ↻ Refresh
+          </button>
+        </div>
       </div>
 
       @if (reviews.length === 0) {
         <div class="empty-state">
           <div class="empty-icon">✓</div>
           <h3>Nothing waiting for review</h3>
-          <p class="muted">Upload a dataset to identify records that need attention.</p>
+          <p class="muted">
+            Upload a dataset to identify records that need attention.
+          </p>
         </div>
       } @else {
         <div class="review-list">
@@ -143,8 +161,12 @@
             <article class="review-card">
               <div class="review-top">
                 <div>
-                  <span class="record-id">{{ item.record_id || 'Source record' }}</span>
-                  <span class="issue-badge">{{ formatIssue(item.issue_type) }}</span>
+                  <span class="record-id">
+                    {{ item.record_id || 'Source record' }}
+                  </span>
+                  <span class="issue-badge">
+                    {{ formatIssue(item.issue_type) }}
+                  </span>
                 </div>
                 <span class="review-number">#{{ item.id }}</span>
               </div>
@@ -161,11 +183,13 @@
 
               <details>
                 <summary>Compare original and normalized data</summary>
+
                 <div class="comparison">
                   <div>
                     <h4>Original values</h4>
                     <pre>{{ formatJson(item.raw_data) }}</pre>
                   </div>
+
                   <div>
                     <h4>Normalized values</h4>
                     <pre>{{ formatJson(item.normalized_data) }}</pre>
@@ -174,13 +198,24 @@
               </details>
 
               <div class="review-actions">
-                <button class="approve-button" (click)="resolveReview(item, 'approve')">
+                <button
+                  class="approve-button"
+                  (click)="resolveReview(item, 'approve')"
+                >
                   ✓ Approve
                 </button>
-                <button class="edit-button" (click)="editReview(item)">
+
+                <button
+                  class="edit-button"
+                  (click)="editReview(item)"
+                >
                   ✎ Edit
                 </button>
-                <button class="reject-button" (click)="resolveReview(item, 'reject')">
+
+                <button
+                  class="reject-button"
+                  (click)="resolveReview(item, 'reject')"
+                >
                   Reject
                 </button>
               </div>

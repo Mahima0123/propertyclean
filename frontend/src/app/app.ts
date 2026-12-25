@@ -1,5 +1,12 @@
-
-import { Component, OnInit, NgZone } from '@angular/core';
+import {
+  Component,
+  OnInit,
+  NgZone,
+  ChangeDetectorRef,
+  Inject,
+  PLATFORM_ID
+} from '@angular/core';
+import { isPlatformBrowser } from '@angular/common';
 
 interface ReviewItem {
   id: number;
@@ -26,6 +33,7 @@ interface ImportSummary {
 })
 export class App implements OnInit {
   private readonly api = 'https://propertytrust-api.onrender.com/api';
+  private readonly isBrowser: boolean;
 
   selectedFile: File | null = null;
   loading = false;
@@ -39,9 +47,27 @@ export class App implements OnInit {
   reviews: ReviewItem[] = [];
   reviewCount = 0;
 
-  constructor(private readonly zone: NgZone) {}
+  constructor(
+    private readonly zone: NgZone,
+    private readonly cdr: ChangeDetectorRef,
+    @Inject(PLATFORM_ID) platformId: Object
+  ) {
+    this.isBrowser = isPlatformBrowser(platformId);
+  }
 
   ngOnInit(): void {
+    if (!this.isBrowser) return;
+
+    const savedBatchId = localStorage.getItem('propertytrust_batch_id');
+
+    if (savedBatchId) {
+      const parsedId = Number(savedBatchId);
+
+      if (Number.isFinite(parsedId) && parsedId > 0) {
+        this.batchId = parsedId;
+      }
+    }
+
     void this.loadReviews();
   }
 
@@ -53,6 +79,7 @@ export class App implements OnInit {
 
   onFileSelected(event: Event): void {
     const input = event.target as HTMLInputElement;
+
     this.selectedFile = input.files?.[0] ?? null;
     this.error = '';
     this.success = '';
@@ -83,21 +110,37 @@ export class App implements OnInit {
         throw new Error(data.error || 'Upload failed.');
       }
 
+      if (!data.batch_id) {
+        throw new Error('Upload succeeded but no batch ID was returned.');
+      }
+
       this.zone.run(() => {
-        this.batchId = data.batch_id;
+        this.batchId = Number(data.batch_id);
         this.summary = data.summary;
         this.success = `Successfully imported ${data.total_rows} records.`;
         this.selectedFile = null;
+
+        if (this.isBrowser) {
+          localStorage.setItem(
+            'propertytrust_batch_id',
+            String(this.batchId)
+          );
+        }
+
+        this.cdr.detectChanges();
       });
 
       await this.loadReviews();
+
     } catch (err) {
       this.zone.run(() => {
         this.error = err instanceof Error ? err.message : 'Upload failed.';
+        this.cdr.detectChanges();
       });
     } finally {
       this.zone.run(() => {
         this.loading = false;
+        this.cdr.detectChanges();
       });
     }
   }
@@ -114,7 +157,8 @@ export class App implements OnInit {
 
       this.zone.run(() => {
         this.reviews = data.results ?? [];
-        this.reviewCount = data.count ?? 0;
+        this.reviewCount = data.count ?? this.reviews.length;
+        this.cdr.detectChanges();
       });
 
     } catch (err) {
@@ -122,6 +166,7 @@ export class App implements OnInit {
         this.error = err instanceof Error
           ? err.message
           : 'Could not load reviews.';
+        this.cdr.detectChanges();
       });
     }
   }
@@ -132,6 +177,7 @@ export class App implements OnInit {
   ): Promise<void> {
     this.error = '';
     this.success = '';
+    this.cdr.detectChanges();
 
     try {
       const response = await fetch(
@@ -149,20 +195,34 @@ export class App implements OnInit {
         throw new Error(data.error || 'Could not save decision.');
       }
 
+      // Remove the resolved item immediately after the server confirms it.
       this.zone.run(() => {
+        this.reviews = this.reviews.filter(
+          review => review.id !== item.id
+        );
+
+        this.reviewCount = Math.max(0, this.reviewCount - 1);
         this.success = `Review ${item.record_id}: ${action} saved.`;
+
+        this.cdr.detectChanges();
       });
 
+      // Synchronize the queue with the latest server data.
       await this.loadReviews();
 
     } catch (err) {
       this.zone.run(() => {
-        this.error = err instanceof Error ? err.message : 'Decision failed.';
+        this.error = err instanceof Error
+          ? err.message
+          : 'Decision failed.';
+        this.cdr.detectChanges();
       });
     }
   }
 
   async editReview(item: ReviewItem): Promise<void> {
+    if (!this.isBrowser) return;
+
     const field = window.prompt(
       'Which field would you like to edit?',
       'zip'
@@ -176,6 +236,7 @@ export class App implements OnInit {
     }
 
     const currentValue = item.normalized_data[field] ?? '';
+
     const value = window.prompt(
       `Enter the corrected value for ${field}:`,
       String(currentValue)
@@ -208,6 +269,7 @@ export class App implements OnInit {
 
       this.zone.run(() => {
         this.success = `Updated ${field} for ${item.record_id}.`;
+        this.cdr.detectChanges();
       });
 
       await this.loadReviews();
@@ -215,15 +277,22 @@ export class App implements OnInit {
     } catch (err) {
       this.zone.run(() => {
         this.error = err instanceof Error ? err.message : 'Edit failed.';
+        this.cdr.detectChanges();
       });
     }
   }
 
   async exportCsv(): Promise<void> {
-    if (!this.batchId) return;
+    if (!this.batchId) {
+      this.error = 'Please upload a CSV before exporting.';
+      return;
+    }
+
+    if (!this.isBrowser) return;
 
     this.exporting = true;
     this.error = '';
+    this.success = '';
 
     try {
       const response = await fetch(
@@ -231,7 +300,7 @@ export class App implements OnInit {
       );
 
       if (!response.ok) {
-        throw new Error('CSV export failed.');
+        throw new Error('CSV export failed. Please try uploading the file again.');
       }
 
       const blob = await response.blob();
@@ -240,21 +309,27 @@ export class App implements OnInit {
 
       link.href = url;
       link.download = `propertytrust-batch-${this.batchId}.csv`;
+
+      document.body.appendChild(link);
       link.click();
+      document.body.removeChild(link);
 
       URL.revokeObjectURL(url);
 
       this.zone.run(() => {
         this.success = 'Your CSV export is ready.';
+        this.cdr.detectChanges();
       });
 
     } catch (err) {
       this.zone.run(() => {
         this.error = err instanceof Error ? err.message : 'Export failed.';
+        this.cdr.detectChanges();
       });
     } finally {
       this.zone.run(() => {
         this.exporting = false;
+        this.cdr.detectChanges();
       });
     }
   }
